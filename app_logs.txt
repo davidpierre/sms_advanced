@@ -1,0 +1,1464 @@
+--------- beginning of main
+10-22 15:50:37.704 17287 17287 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 15:50:37.867 17287 17339 I flutter : The Dart VM service is listening on http://127.0.0.1:45055/jcVns6QevC4=/
+10-22 15:50:46.369 17287 17287 D MainActivity: ❌ User declined to set as default SMS app
+10-22 15:51:50.736 17287 17287 I flutter : Error in sendSms: PlatformException(error, Invalid message body, null, java.lang.IllegalArgumentException: Invalid message body
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.telephony.SmsManager.sendTextMessageInternal(SmsManager.java:753)
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.telephony.SmsManager.sendTextMessage(SmsManager.java:600)
+10-22 15:51:50.736 17287 17287 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.sendSmsMessage(SmsSender.kt:94)
+10-22 15:51:50.736 17287 17287 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.handle(SmsSender.kt:39)
+10-22 15:51:50.736 17287 17287 I flutter : 	at com.elyudde.sms_advanced.SmsSender.onMethodCall(SmsSender.kt:120)
+10-22 15:51:50.736 17287 17287 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 15:51:50.736 17287 17287 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 15:51:50.736 17287 17287 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 15:51:50.736 17287 17287 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.os.Looper.loop(Looper.java:342)
+10-22 15:51:50.736 17287 17287 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 15:51:50.736 17287 17287 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 15:51:50.736 17287 17287 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 15:51:50.736 17287 17287 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 15:51:50.736 17287 17287 I flutter : )
+10-22 15:51:50.738 17287 17287 I flutter : Error sending MMS: PlatformException(error, Invalid message body, null, java.lang.IllegalArgumentException: Invalid message body
+10-22 15:51:50.738 17287 17287 I flutter : 	at android.telephony.SmsManager.sendTextMessageInternal(SmsManager.java:753)
+10-22 15:51:50.738 17287 17287 I flutter : 	at android.telephony.SmsManager.sendTextMessage(SmsManager.java:600)
+10-22 15:51:50.738 17287 17287 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.sendSmsMessage(SmsSender.kt:94)
+10-22 15:51:50.738 17287 17287 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.handle(SmsSender.kt:39)
+10-22 15:51:50.738 17287 17287 I flutter : 	at com.elyudde.sms_advanced.SmsSender.onMethodCall(SmsSender.kt:120)
+10-22 15:51:50.738 17287 17287 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 15:51:50.738 17287 17287 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 15:51:50.738 17287 17287 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 15:51:50.738 17287 17287 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 15:51:50.738 17287 17287 I flutter : 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 15:51:50.738 17287 17287 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 15:51:50.738 17287 17287 I flutter : 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 15:51:50.739 17287 17287 I flutter : 	at android.os.Looper.loop(Looper.java:342)
+10-22 15:51:50.739 17287 17287 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 15:51:50.739 17287 17287 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 15:51:50.739 17287 17287 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 15:51:50.739 17287 17287 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 15:51:50.739 17287 17287 I flutter : )
+10-22 15:53:45.432 17895 17895 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 15:53:45.577 17895 17942 I flutter : The Dart VM service is listening on http://127.0.0.1:32915/_M3Yz0p65S8=/
+10-22 15:53:55.237 17895 17895 D MainActivity: ❌ User declined to set as default SMS app
+10-22 15:53:57.971 17895 17895 D MainActivity: ❌ User declined to set as default SMS app
+10-22 15:54:58.930 18138 18138 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 15:54:59.078 18138 18183 I flutter : The Dart VM service is listening on http://127.0.0.1:34977/36dSjqdigUI=/
+10-22 15:55:06.670 18138 18138 D MainActivity: ❌ User declined to set as default SMS app
+10-22 15:56:11.003 18138 18138 I flutter : 📱 New SMS received from +15627162080: Itxitzjgx
+10-22 15:56:14.280 18138 18138 I flutter : 📱 New SMS received from +15627162080: Kgxigx
+10-22 15:57:47.087 18138 18138 E flutter : [ERROR:flutter/lib/ui/window/platform_configuration.cc(392)] Reported frame time is older than the last one; clamping. 11477538895 < 11477539370 ~= 475
+10-22 15:57:50.641 18138 18138 I flutter : 📱 New SMS received from +15627162080: Gkzjgzjfz
+10-22 16:01:16.472 18872 18872 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:01:16.609 18872 18917 I flutter : The Dart VM service is listening on http://127.0.0.1:43193/FElZgTbksZ8=/
+10-22 16:01:18.563 18872 18872 I flutter : 📨 Loaded 42 total messages
+10-22 16:01:18.565 18872 18872 I flutter : 📱 Found 2 conversations
+10-22 16:01:18.571 18872 18872 I flutter : ✅ Loaded 2 threads
+10-22 16:01:23.770 18872 18872 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:01:27.677 18872 18872 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:01:32.149 18872 18872 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:01:32.151 18872 18872 I flutter : ✅ Returning 41 messages
+10-22 16:01:39.709 18872 18872 I flutter : 📨 Loaded 42 total messages
+10-22 16:01:39.709 18872 18872 I flutter : 📱 Found 2 conversations
+10-22 16:01:39.709 18872 18872 I flutter : ✅ Loaded 2 threads
+10-22 16:01:39.809 18872 18872 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:01:39.810 18872 18872 I flutter : ✅ Returning 41 messages
+10-22 16:01:43.741 18872 18872 I flutter : 📱 New SMS received from +15627162080: Iyzigzjgz
+10-22 16:01:49.840 18872 18872 I flutter : 📱 New SMS received from +15627162080: Ig ig 
+10-22 16:01:57.027 18872 18872 I flutter : 📨 Loaded 42 total messages
+10-22 16:01:57.027 18872 18872 I flutter : 📱 Found 2 conversations
+10-22 16:01:57.027 18872 18872 I flutter : ✅ Loaded 2 threads
+10-22 16:01:57.097 18872 18872 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:01:57.097 18872 18872 I flutter : ✅ Returning 41 messages
+10-22 16:02:51.239 18872 18872 I flutter : 📨 Loaded 42 total messages
+10-22 16:02:51.239 18872 18872 I flutter : 📱 Found 2 conversations
+10-22 16:02:51.239 18872 18872 I flutter : ✅ Loaded 2 threads
+10-22 16:02:51.308 18872 18872 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:02:51.309 18872 18872 I flutter : ✅ Returning 41 messages
+10-22 16:04:38.728 19267 19267 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:04:38.916 19267 19339 I flutter : The Dart VM service is listening on http://127.0.0.1:34067/uUOtsVzO1LY=/
+10-22 16:04:40.925 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:04:40.927 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:04:40.933 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:04:45.938 19267 19267 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:04:48.699 19267 19267 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:04:48.701 19267 19267 I flutter : ✅ Returning 41 messages
+10-22 16:04:53.245 19267 19267 I flutter : 📱 New SMS received from +15627162080: Utzufzuf
+10-22 16:04:53.284 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:04:53.284 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:04:53.284 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:04:58.150 19267 19267 I flutter : 📱 New SMS received from +15627162080: Jgzjfzjfz
+10-22 16:04:58.176 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:04:58.177 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:04:58.177 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:05:00.207 19267 19267 I flutter : 📱 New SMS received from +15627162080: Jg,jgzjgz
+10-22 16:05:00.243 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:05:00.244 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:05:00.244 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:05:43.677 19267 19267 I flutter : 📱 New SMS received from +15627162080: Jgzjfz
+10-22 16:05:43.714 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:05:43.715 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:05:43.715 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:05:45.854 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:05:45.854 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:05:45.854 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:05:47.655 19267 19267 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:05:47.655 19267 19267 I flutter : ✅ Returning 41 messages
+10-22 16:06:17.143 19267 19267 I flutter : 📱 New SMS received from +15627162080: Ufzhfzhfz
+10-22 16:06:17.170 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:17.170 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:17.170 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:06:19.716 19267 19267 I flutter : 📱 New SMS received from +15627162080: Jgzjgzjgz
+10-22 16:06:19.742 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:19.742 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:19.743 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:06:22.455 19267 19267 I flutter : 📱 New SMS received from +15627162080: Cgxjgxjgz
+10-22 16:06:22.517 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:22.517 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:22.517 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:06:24.807 19267 19267 I flutter : 📱 New SMS received from +15627162080: Jgzjgzgd
+10-22 16:06:24.830 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:24.830 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:24.830 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:06:28.157 19267 19267 E flutter : [ERROR:flutter/lib/ui/window/platform_configuration.cc(392)] Reported frame time is older than the last one; clamping. 11998610072 < 11998610119 ~= 47
+10-22 16:06:28.845 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:28.846 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:28.846 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:06:28.913 19267 19267 I flutter : 📬 Loaded 41 messages for +15627162080
+10-22 16:06:28.913 19267 19267 I flutter : ✅ Returning 41 messages
+10-22 16:06:33.084 19267 19267 I flutter : 📱 New SMS received from +15627162080: Kgzkgzjgz
+10-22 16:06:33.112 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:33.112 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:33.112 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:06:50.613 19267 19267 I flutter : 📱 New SMS received from +15627162080: Itzjtz
+10-22 16:06:50.639 19267 19267 I flutter : 📨 Loaded 42 total messages
+10-22 16:06:50.639 19267 19267 I flutter : 📱 Found 2 conversations
+10-22 16:06:50.639 19267 19267 I flutter : ✅ Loaded 2 threads
+10-22 16:07:08.894 19844 19844 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:07:09.036 19844 19917 I flutter : The Dart VM service is listening on http://127.0.0.1:42175/2ZrwPlzPzg0=/
+10-22 16:07:10.921 19844 19844 I flutter : 📨 Loaded 42 total messages
+10-22 16:07:10.923 19844 19844 I flutter : 📱 Found 2 conversations
+10-22 16:07:10.930 19844 19844 I flutter : ✅ Loaded 2 threads
+10-22 16:07:14.762 19844 19844 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:07:31.002 19844 19844 I flutter : 📱 New SMS received from +15627162080: Utzutzurz
+10-22 16:07:31.620 19844 19844 I flutter : 📨 Loaded 42 total messages
+10-22 16:07:31.621 19844 19844 I flutter : 📱 Found 2 conversations
+10-22 16:07:31.621 19844 19844 I flutter : ✅ Loaded 2 threads
+10-22 16:07:33.085 19844 19844 I flutter : 📱 New SMS received from +15627162080: Ufzufz
+10-22 16:07:33.619 19844 19844 I flutter : 📨 Loaded 42 total messages
+10-22 16:07:33.619 19844 19844 I flutter : 📱 Found 2 conversations
+10-22 16:07:33.619 19844 19844 I flutter : ✅ Loaded 2 threads
+10-22 16:07:35.640 19844 19844 I flutter : 📱 New SMS received from +15627162080: Utzurzjtd
+10-22 16:07:36.171 19844 19844 I flutter : 📨 Loaded 42 total messages
+10-22 16:07:36.171 19844 19844 I flutter : 📱 Found 2 conversations
+10-22 16:07:36.171 19844 19844 I flutter : ✅ Loaded 2 threads
+10-22 16:07:38.121 19844 19844 I flutter : 📱 New SMS received from +15627162080: Jfzjfz
+10-22 16:07:38.653 19844 19844 I flutter : 📨 Loaded 42 total messages
+10-22 16:07:38.653 19844 19844 I flutter : 📱 Found 2 conversations
+10-22 16:07:38.653 19844 19844 I flutter : ✅ Loaded 2 threads
+10-22 16:07:42.518 19844 19844 I flutter : 📱 New SMS received from +15627162080: Situtsjtz
+10-22 16:07:43.039 19844 19844 I flutter : 📨 Loaded 42 total messages
+10-22 16:07:43.040 19844 19844 I flutter : 📱 Found 2 conversations
+10-22 16:07:43.040 19844 19844 I flutter : ✅ Loaded 2 threads
+10-22 16:09:11.973 20482 20482 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:09:12.136 20482 20571 I flutter : The Dart VM service is listening on http://127.0.0.1:34947/sx1HIcjKmEs=/
+10-22 16:09:14.202 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:09:14.205 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:09:14.212 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:09:17.201 20482 20482 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:09:44.226 20482 20482 I flutter : 📱 New SMS received from +15627162080: Itzitzjfz
+10-22 16:09:44.806 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:09:44.806 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:09:44.806 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:09:50.194 20482 20482 I flutter : 📱 New SMS received from +15627162080: Itsitsits
+10-22 16:09:50.736 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:09:50.737 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:09:50.737 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:09:55.009 20482 20482 I flutter : 📱 New SMS received from +15627162080: Htest
+10-22 16:09:55.556 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:09:55.556 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:09:55.557 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:10:09.215 20482 20482 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:10:15.239 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:10:15.239 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:10:15.239 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:10:15.303 20482 20482 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:10:19.010 20482 20482 I flutter : 📱 New SMS received from +15627162080: Good
+10-22 16:10:19.556 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:10:19.556 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:10:19.557 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:10:24.089 20482 20482 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:10:24.089 20482 20482 I flutter : 📱 Found 4 conversations
+10-22 16:10:24.090 20482 20482 I flutter : ✅ Loaded 4 threads
+10-22 16:12:49.739 20972 20972 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:12:49.887 20972 21092 I flutter : The Dart VM service is listening on http://127.0.0.1:45615/hHxAAJeRlM8=/
+10-22 16:12:52.002 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:12:52.004 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:12:52.012 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:12:55.406 20972 20972 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:13:15.092 20972 20972 I flutter : 📱 New SMS received from +15627162080: Ydjgsfcgoog
+10-22 16:13:15.669 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:13:15.669 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:13:15.669 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:13:22.383 20972 20972 I flutter : 📱 New SMS received from +15627162080: Gidjd
+10-22 16:13:22.926 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:13:22.926 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:13:22.927 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:13:25.858 20972 20972 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:13:30.871 20972 20972 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:13:30.958 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:13:30.958 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:13:30.959 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:13:30.981 20972 20972 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:13:31.008 20972 20972 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:13:37.249 20972 20972 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:13:37.338 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:13:37.339 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:13:37.339 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:13:37.428 20972 20972 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:13:40.937 20972 20972 I flutter : 📱 New SMS received from +15627162080: Etjeyj
+10-22 16:13:41.482 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:13:41.482 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:13:41.483 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:14:19.793 20972 20972 I flutter : 📱 New SMS received from +15627162080: Kgxkgx
+10-22 16:14:20.389 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:14:20.392 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:14:20.392 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:14:21.040 20972 20972 I flutter : 📱 New SMS received from +15627162080: Khxkgzkhz
+10-22 16:14:21.604 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:14:21.605 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:14:21.605 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:14:23.400 20972 20972 I flutter : 📱 New SMS received from +15627162080: Kgzs33sxty
+10-22 16:14:23.950 20972 20972 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:14:23.950 20972 20972 I flutter : 📱 Found 4 conversations
+10-22 16:14:23.951 20972 20972 I flutter : ✅ Loaded 4 threads
+10-22 16:14:54.493 21371 21371 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:14:54.655 21371 21472 I flutter : The Dart VM service is listening on http://127.0.0.1:35593/7BEJZOMjPNo=/
+10-22 16:14:57.008 21371 21371 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:14:57.011 21371 21371 I flutter : 📱 Found 4 conversations
+10-22 16:14:57.018 21371 21371 I flutter : ✅ Loaded 4 threads
+10-22 16:14:58.777 21371 21371 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:15:16.507 21371 21371 I flutter : 📱 New SMS received from +15627162080: Ftsktsfjs
+10-22 16:15:17.127 21371 21371 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:15:17.127 21371 21371 I flutter : 📱 Found 4 conversations
+10-22 16:15:17.127 21371 21371 I flutter : ✅ Loaded 4 threads
+10-22 16:15:18.701 21371 21371 I flutter : 📱 New SMS received from +15627162080: Gkdtks
+10-22 16:15:19.244 21371 21371 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:15:19.245 21371 21371 I flutter : 📱 Found 4 conversations
+10-22 16:15:19.245 21371 21371 I flutter : ✅ Loaded 4 threads
+10-22 16:15:21.731 21371 21371 I flutter : 📱 New SMS received from +15627162080: Bjivhxhz
+10-22 16:15:22.272 21371 21371 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:15:22.272 21371 21371 I flutter : 📱 Found 4 conversations
+10-22 16:15:22.272 21371 21371 I flutter : ✅ Loaded 4 threads
+10-22 16:15:26.509 21371 21371 I flutter : 📱 New SMS received from +15627162080: Goog noe
+10-22 16:15:27.059 21371 21371 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:15:27.060 21371 21371 I flutter : 📱 Found 4 conversations
+10-22 16:15:27.060 21371 21371 I flutter : ✅ Loaded 4 threads
+10-22 16:16:30.870 21745 21745 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:16:31.025 21745 21828 I flutter : The Dart VM service is listening on http://127.0.0.1:39775/Qj5qQnz36zQ=/
+10-22 16:16:33.142 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:16:33.144 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:16:33.150 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:16:35.745 21745 21745 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:16:49.988 21745 21745 I flutter : 📱 New SMS received from +15627162080: Iysjtskysky
+10-22 16:16:51.490 21745 21745 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:16:51.534 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:16:51.534 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:16:51.534 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:16:51.897 21745 21745 I flutter : 📱 New SMS received from +15627162080: Xhgxyxy
+10-22 16:16:53.399 21745 21745 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:16:53.453 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:16:53.453 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:16:53.453 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:16:57.649 21745 21745 I flutter : 📱 New SMS received from +15627162080: 👋 
+10-22 16:16:58.966 21745 21745 I flutter : 📱 New SMS received from +15627162080: Cgzgz
+10-22 16:16:59.151 21745 21745 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:16:59.202 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:16:59.202 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:16:59.202 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:17:00.469 21745 21745 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:17:00.526 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:17:00.526 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:17:00.526 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:17:00.696 21745 21745 I flutter : 📱 New SMS received from +15627162080: XcBXJ
+10-22 16:17:02.198 21745 21745 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:17:02.256 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:17:02.256 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:17:02.256 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:17:02.852 21745 21745 I flutter : 📱 New SMS received from +15627162080:  NMGJDDH
+10-22 16:17:04.354 21745 21745 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:17:04.409 21745 21745 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:17:04.409 21745 21745 I flutter : 📱 Found 4 conversations
+10-22 16:17:04.409 21745 21745 I flutter : ✅ Loaded 4 threads
+10-22 16:17:47.848 22088 22088 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:17:47.997 22088 22169 I flutter : The Dart VM service is listening on http://127.0.0.1:39069/oHUcaTxrVdQ=/
+10-22 16:17:50.162 22088 22088 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:17:50.163 22088 22088 I flutter : 📱 Found 4 conversations
+10-22 16:17:50.167 22088 22088 I flutter : ✅ Loaded 4 threads
+10-22 16:17:52.854 22088 22088 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:18:11.332 22088 22088 I flutter : 📱 New SMS received from +15627162080: USUDYSTD
+10-22 16:18:12.834 22088 22088 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:18:12.918 22088 22088 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:18:12.919 22088 22088 I flutter : 📱 Found 4 conversations
+10-22 16:18:12.919 22088 22088 I flutter : ✅ Loaded 4 threads
+10-22 16:18:13.790 22088 22088 I flutter : 📱 New SMS received from +15627162080: HXDTZYX
+10-22 16:18:15.291 22088 22088 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:18:15.336 22088 22088 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:18:15.336 22088 22088 I flutter : 📱 Found 4 conversations
+10-22 16:18:15.337 22088 22088 I flutter : ✅ Loaded 4 threads
+10-22 16:18:15.868 22088 22088 I flutter : 📱 New SMS received from +15627162080: CUVOVJCF
+10-22 16:18:17.370 22088 22088 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:18:17.422 22088 22088 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:18:17.423 22088 22088 I flutter : 📱 Found 4 conversations
+10-22 16:18:17.423 22088 22088 I flutter : ✅ Loaded 4 threads
+10-22 16:18:20.075 22088 22088 I flutter : 📱 New SMS received from +15627162080: fufhsjduduf
+10-22 16:18:21.576 22088 22088 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:18:21.625 22088 22088 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:18:21.625 22088 22088 I flutter : 📱 Found 4 conversations
+10-22 16:18:21.626 22088 22088 I flutter : ✅ Loaded 4 threads
+10-22 16:18:22.202 22088 22088 I flutter : 📱 New SMS received from +15627162080: Jchxjgzjgz
+10-22 16:18:23.704 22088 22088 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:18:23.760 22088 22088 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:18:23.761 22088 22088 I flutter : 📱 Found 4 conversations
+10-22 16:18:23.761 22088 22088 I flutter : ✅ Loaded 4 threads
+10-22 16:19:55.128 22463 22463 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:19:55.306 22463 22543 I flutter : The Dart VM service is listening on http://127.0.0.1:37093/gEohMld-X9U=/
+10-22 16:19:57.357 22463 22463 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:19:57.358 22463 22463 I flutter : 📱 Found 4 conversations
+10-22 16:19:57.365 22463 22463 I flutter : ✅ Loaded 4 threads
+10-22 16:20:00.352 22463 22463 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:20:15.310 22463 22463 I flutter : 📱 New SMS received from +15627162080: Test
+10-22 16:20:15.310 22463 22463 I flutter :    Message ID: null, ThreadID: 1
+10-22 16:20:17.315 22463 22463 I flutter : ⏱️ Reloading threads after 2 second delay...
+10-22 16:20:17.444 22463 22463 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:20:17.444 22463 22463 I flutter : 📱 Found 4 conversations
+10-22 16:20:17.445 22463 22463 I flutter : ✅ Loaded 4 threads
+10-22 16:20:21.931 22463 22463 I flutter : 📱 New SMS received from +15627162080: 2test
+10-22 16:20:21.931 22463 22463 I flutter :    Message ID: null, ThreadID: 1
+10-22 16:20:23.933 22463 22463 I flutter : ⏱️ Reloading threads after 2 second delay...
+10-22 16:20:23.986 22463 22463 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:20:23.987 22463 22463 I flutter : 📱 Found 4 conversations
+10-22 16:20:23.987 22463 22463 I flutter : ✅ Loaded 4 threads
+10-22 16:24:15.270 23141 23141 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:24:15.430 23141 23190 I flutter : The Dart VM service is listening on http://127.0.0.1:45599/l2pf1Ipbf_M=/
+10-22 16:24:17.655 23141 23141 I flutter : 📨 Loaded 99 total messages (57 sent, 42 received)
+10-22 16:24:17.660 23141 23141 I flutter : 📱 Found 4 conversations
+10-22 16:24:17.665 23141 23141 I flutter : ✅ Loaded 4 threads
+10-22 16:24:20.391 23141 23141 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:24:34.919 23141 23141 I flutter : 📱 New SMS received from +15627162080: Test3
+10-22 16:24:34.957 23141 23141 D MainActivity: ✅ Saved SMS to database with ID: 100
+10-22 16:24:34.959 23141 23141 I flutter : ✅ Saved to database with ID: 100
+10-22 16:24:35.461 23141 23141 I flutter : ⏱️ Reloading threads...
+10-22 16:24:35.512 23141 23141 I flutter : 📨 Loaded 100 total messages (57 sent, 43 received)
+10-22 16:24:35.512 23141 23141 I flutter : 📱 Found 4 conversations
+10-22 16:24:35.512 23141 23141 I flutter : ✅ Loaded 4 threads
+10-22 16:24:40.896 23141 23141 I flutter : 📱 New SMS received from +15627162080: Test4
+10-22 16:24:40.917 23141 23141 D MainActivity: ✅ Saved SMS to database with ID: 101
+10-22 16:24:40.918 23141 23141 I flutter : ✅ Saved to database with ID: 101
+10-22 16:24:41.419 23141 23141 I flutter : ⏱️ Reloading threads...
+10-22 16:24:41.464 23141 23141 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:24:41.465 23141 23141 I flutter : 📱 Found 4 conversations
+10-22 16:24:41.465 23141 23141 I flutter : ✅ Loaded 4 threads
+10-22 16:24:51.240 23141 23141 I flutter : 📷 New MMS received from +15627162080
+10-22 16:24:51.240 23141 23141 I flutter :    Text: Gxtuxjyx
+10-22 16:24:51.242 23141 23141 I flutter :    Images: 0
+10-22 16:24:52.744 23141 23141 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:24:52.809 23141 23141 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:24:52.809 23141 23141 I flutter : 📱 Found 4 conversations
+10-22 16:24:52.810 23141 23141 I flutter : ✅ Loaded 4 threads
+10-22 16:25:04.753 23141 23141 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:25:04.756 23141 23141 I flutter : ✅ Returning 43 messages
+10-22 16:25:04.757 23141 23141 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:25:12.090 23141 23141 I flutter : Error in sendSms: PlatformException(error, Invalid message body, null, java.lang.IllegalArgumentException: Invalid message body
+10-22 16:25:12.090 23141 23141 I flutter : 	at android.telephony.SmsManager.sendTextMessageInternal(SmsManager.java:753)
+10-22 16:25:12.090 23141 23141 I flutter : 	at android.telephony.SmsManager.sendTextMessage(SmsManager.java:600)
+10-22 16:25:12.090 23141 23141 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.sendSmsMessage(SmsSender.kt:94)
+10-22 16:25:12.090 23141 23141 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.handle(SmsSender.kt:39)
+10-22 16:25:12.090 23141 23141 I flutter : 	at com.elyudde.sms_advanced.SmsSender.onMethodCall(SmsSender.kt:120)
+10-22 16:25:12.090 23141 23141 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 16:25:12.090 23141 23141 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 16:25:12.090 23141 23141 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 16:25:12.090 23141 23141 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 16:25:12.090 23141 23141 I flutter : 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 16:25:12.090 23141 23141 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.os.Looper.loop(Looper.java:342)
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 16:25:12.091 23141 23141 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 16:25:12.091 23141 23141 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 16:25:12.091 23141 23141 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 16:25:12.091 23141 23141 I flutter : )
+10-22 16:25:12.091 23141 23141 I flutter : Error sending MMS: PlatformException(error, Invalid message body, null, java.lang.IllegalArgumentException: Invalid message body
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.telephony.SmsManager.sendTextMessageInternal(SmsManager.java:753)
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.telephony.SmsManager.sendTextMessage(SmsManager.java:600)
+10-22 16:25:12.091 23141 23141 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.sendSmsMessage(SmsSender.kt:94)
+10-22 16:25:12.091 23141 23141 I flutter : 	at com.elyudde.sms_advanced.SmsSenderMethodHandler.handle(SmsSender.kt:39)
+10-22 16:25:12.091 23141 23141 I flutter : 	at com.elyudde.sms_advanced.SmsSender.onMethodCall(SmsSender.kt:120)
+10-22 16:25:12.091 23141 23141 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 16:25:12.091 23141 23141 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 16:25:12.091 23141 23141 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 16:25:12.091 23141 23141 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 16:25:12.091 23141 23141 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 16:25:12.092 23141 23141 I flutter : 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 16:25:12.092 23141 23141 I flutter : 	at android.os.Looper.loop(Looper.java:342)
+10-22 16:25:12.092 23141 23141 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 16:25:12.092 23141 23141 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 16:25:12.092 23141 23141 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 16:25:12.092 23141 23141 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 16:25:12.092 23141 23141 I flutter : )
+10-22 16:28:59.037 23822 23822 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:28:59.266 23822 23874 I flutter : The Dart VM service is listening on http://127.0.0.1:37951/yu4UST1LlnA=/
+10-22 16:29:01.685 23822 23822 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:29:01.687 23822 23822 I flutter : 📱 Found 4 conversations
+10-22 16:29:01.691 23822 23822 I flutter : ✅ Loaded 4 threads
+10-22 16:29:06.115 23822 23822 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:29:34.439 23822 23822 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:29:34.442 23822 23822 I flutter : ✅ Returning 43 messages
+10-22 16:29:34.443 23822 23822 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:29:36.136 23822 23822 I flutter : 📷 New MMS received from +15627162080
+10-22 16:29:36.137 23822 23822 I flutter :    Text: Gxtuxjyx
+10-22 16:29:36.139 23822 23822 I flutter :    Images: 0
+10-22 16:29:37.641 23822 23822 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:29:37.643 23822 23822 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:29:37.712 23822 23822 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:29:37.712 23822 23822 I flutter : ✅ Returning 43 messages
+10-22 16:29:37.713 23822 23822 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:29:37.946 23822 23822 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:29:37.946 23822 23822 I flutter : 📱 Found 4 conversations
+10-22 16:29:37.947 23822 23822 I flutter : ✅ Loaded 4 threads
+10-22 16:29:37.948 23822 23822 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:29:38.027 23822 23822 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:29:38.030 23822 23822 I flutter : ✅ Returning 43 messages
+10-22 16:29:38.031 23822 23822 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:29:41.127 23822 23822 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/36e443be-64a2-454c-8d34-33c0d61879e2/41.jpg
+10-22 16:29:41.154 23822 23822 I flutter : Error sending MMS: PlatformException(NOT_DEFAULT_APP, App must be set as default SMS app to send MMS, null, null)
+10-22 16:30:08.301 23822 23822 I flutter : 📷 New MMS received from +15627162080
+10-22 16:30:08.301 23822 23822 I flutter :    Text: Gxtuxjyx
+10-22 16:30:08.301 23822 23822 I flutter :    Images: 0
+10-22 16:30:09.802 23822 23822 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:30:09.802 23822 23822 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:30:09.836 23822 23822 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:30:09.837 23822 23822 I flutter : ✅ Returning 43 messages
+10-22 16:30:09.837 23822 23822 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:30:09.933 23822 23822 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:30:09.933 23822 23822 I flutter : 📱 Found 4 conversations
+10-22 16:30:09.933 23822 23822 I flutter : ✅ Loaded 4 threads
+10-22 16:30:09.934 23822 23822 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:30:09.964 23822 23822 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:30:09.964 23822 23822 I flutter : ✅ Returning 43 messages
+10-22 16:30:09.964 23822 23822 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:30:11.991 23822 23822 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/36e443be-64a2-454c-8d34-33c0d61879e2/41.jpg
+10-22 16:30:12.008 23822 23822 I flutter : Error sending MMS: PlatformException(NOT_DEFAULT_APP, App must be set as default SMS app to send MMS, null, null)
+10-22 16:33:48.075 24666 24666 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:33:48.232 24666 24720 I flutter : The Dart VM service is listening on http://127.0.0.1:42757/gLeQAWZqe8M=/
+10-22 16:33:50.468 24666 24666 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:33:50.470 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:33:50.477 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:33:55.333 24666 24666 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:34:21.940 24666 24666 I flutter : 📷 New MMS received from +15627162080
+10-22 16:34:21.941 24666 24666 I flutter :    Text: Gxtuxjyx
+10-22 16:34:21.942 24666 24666 I flutter :    Images: 0
+10-22 16:34:23.445 24666 24666 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:34:23.536 24666 24666 I flutter : 📨 Loaded 101 total messages (57 sent, 44 received)
+10-22 16:34:23.537 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:34:23.537 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:34:40.204 24666 24666 I flutter : 📬 Loaded 43 messages for +15627162080
+10-22 16:34:40.208 24666 24666 I flutter : ✅ Returning 43 messages
+10-22 16:34:40.209 24666 24666 I flutter : 💬 ChatScreen: Loaded 43 messages for conversation
+10-22 16:34:45.597 24666 24666 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg
+10-22 16:34:45.615 24666 24666 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:34:45.615 24666 24666 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:34:45.620 24666 24666 E MainActivity: Error sending MMS: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri()
+10-22 16:34:45.620 24666 24666 E MainActivity: android.os.FileUriExposedException: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri()
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.os.StrictMode.onFileUriExposed(StrictMode.java:2259)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.net.Uri.checkFileUriExposed(Uri.java:2402)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.content.ClipData.prepareToLeaveProcess(ClipData.java:1168)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13208)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13217)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13192)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.app.Instrumentation.execStartActivity(Instrumentation.java:1999)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.app.Activity.startActivityForResult(Activity.java:6043)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:675)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.app.Activity.startActivityForResult(Activity.java:6001)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:660)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.app.Activity.startActivity(Activity.java:6498)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.app.Activity.startActivity(Activity.java:6465)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.sendMms(MainActivity.kt:144)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.configureFlutterEngine$lambda$0(MainActivity.kt:43)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.$r8$lambda$j-EzdDOZVkl_9CiEXVCDT3dC2wo(Unknown Source:0)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity$$ExternalSyntheticLambda0.onMethodCall(D8$$SyntheticClass:0)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.os.Looper.loop(Looper.java:342)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 16:34:45.620 24666 24666 E MainActivity: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 16:34:45.628 24666 24666 I flutter : Error sending MMS: PlatformException(MMS_ERROR, Failed to send MMS: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri(), null, null)
+10-22 16:34:57.727 24666 24666 I flutter : 📱 New SMS received from +15627162080: Dhzgzgz
+10-22 16:34:57.776 24666 24666 D MainActivity: ✅ Saved SMS to database with ID: 102
+10-22 16:34:57.777 24666 24666 I flutter : ✅ Saved to database with ID: 102
+10-22 16:34:58.279 24666 24666 I flutter : ⏱️ Reloading threads...
+10-22 16:34:58.280 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:34:58.306 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:34:58.306 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:34:58.306 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:34:58.398 24666 24666 I flutter : 📨 Loaded 102 total messages (57 sent, 45 received)
+10-22 16:34:58.399 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:34:58.399 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:34:58.399 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:34:58.420 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:34:58.421 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:34:58.421 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:02.306 24666 24666 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg
+10-22 16:35:02.327 24666 24666 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:35:02.327 24666 24666 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:35:02.328 24666 24666 E MainActivity: Error sending MMS: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri()
+10-22 16:35:02.328 24666 24666 E MainActivity: android.os.FileUriExposedException: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri()
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.os.StrictMode.onFileUriExposed(StrictMode.java:2259)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.net.Uri.checkFileUriExposed(Uri.java:2402)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.content.ClipData.prepareToLeaveProcess(ClipData.java:1168)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13208)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13217)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13192)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.app.Instrumentation.execStartActivity(Instrumentation.java:1999)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.app.Activity.startActivityForResult(Activity.java:6043)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:675)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.app.Activity.startActivityForResult(Activity.java:6001)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:660)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.app.Activity.startActivity(Activity.java:6498)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.app.Activity.startActivity(Activity.java:6465)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.sendMms(MainActivity.kt:144)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.configureFlutterEngine$lambda$0(MainActivity.kt:43)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.$r8$lambda$j-EzdDOZVkl_9CiEXVCDT3dC2wo(Unknown Source:0)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity$$ExternalSyntheticLambda0.onMethodCall(D8$$SyntheticClass:0)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.os.Looper.loop(Looper.java:342)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 16:35:02.328 24666 24666 E MainActivity: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 16:35:02.330 24666 24666 I flutter : Error sending MMS: PlatformException(MMS_ERROR, Failed to send MMS: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri(), null, null)
+10-22 16:35:07.939 24666 24666 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg
+10-22 16:35:07.955 24666 24666 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:35:07.955 24666 24666 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:35:07.956 24666 24666 E MainActivity: Error sending MMS: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri()
+10-22 16:35:07.956 24666 24666 E MainActivity: android.os.FileUriExposedException: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri()
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.os.StrictMode.onFileUriExposed(StrictMode.java:2259)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.net.Uri.checkFileUriExposed(Uri.java:2402)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.content.ClipData.prepareToLeaveProcess(ClipData.java:1168)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13208)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13217)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:13192)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.app.Instrumentation.execStartActivity(Instrumentation.java:1999)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.app.Activity.startActivityForResult(Activity.java:6043)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:675)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.app.Activity.startActivityForResult(Activity.java:6001)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at androidx.activity.ComponentActivity.startActivityForResult(ComponentActivity.kt:660)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.app.Activity.startActivity(Activity.java:6498)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.app.Activity.startActivity(Activity.java:6465)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.sendMms(MainActivity.kt:144)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.configureFlutterEngine$lambda$0(MainActivity.kt:43)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity.$r8$lambda$j-EzdDOZVkl_9CiEXVCDT3dC2wo(Unknown Source:0)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at com.example.sms_advanced.MainActivity$$ExternalSyntheticLambda0.onMethodCall(D8$$SyntheticClass:0)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:292)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:319)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.os.Handler.handleCallback(Handler.java:959)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.os.Looper.loopOnce(Looper.java:257)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.os.Looper.loop(Looper.java:342)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at android.app.ActivityThread.main(ActivityThread.java:9638)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at java.lang.reflect.Method.invoke(Native Method)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+10-22 16:35:07.956 24666 24666 E MainActivity: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+10-22 16:35:07.958 24666 24666 I flutter : Error sending MMS: PlatformException(MMS_ERROR, Failed to send MMS: file:///data/user/0/com.example.sms_advanced/cache/37f1b2aa-bf45-467a-a019-d6f7e8772183/41.jpg exposed beyond app through ClipData.Item.getUri(), null, null)
+10-22 16:35:16.819 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:16.894 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:35:16.895 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:35:16.895 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:17.033 24666 24666 I flutter : 📨 Loaded 102 total messages (57 sent, 45 received)
+10-22 16:35:17.034 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:35:17.034 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:35:17.036 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:17.136 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:35:17.136 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:35:17.136 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:20.003 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:35:20.004 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:35:20.004 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:25.422 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:25.452 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:35:25.452 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:35:25.452 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:25.533 24666 24666 I flutter : 📨 Loaded 102 total messages (57 sent, 45 received)
+10-22 16:35:25.533 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:35:25.533 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:35:25.534 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:25.563 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:35:25.563 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:35:25.563 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:25.660 24666 24666 I flutter : 📬 Loaded 44 messages for +15627162080
+10-22 16:35:25.660 24666 24666 I flutter : ✅ Returning 44 messages
+10-22 16:35:25.660 24666 24666 I flutter : 💬 ChatScreen: Loaded 44 messages for conversation
+10-22 16:35:29.861 24666 24666 I flutter : 📱 New SMS received from +15627162080: Jgzkgzkgz
+10-22 16:35:29.897 24666 24666 D MainActivity: ✅ Saved SMS to database with ID: 103
+10-22 16:35:29.898 24666 24666 I flutter : ✅ Saved to database with ID: 103
+10-22 16:35:30.400 24666 24666 I flutter : ⏱️ Reloading threads...
+10-22 16:35:30.401 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:30.440 24666 24666 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:35:30.441 24666 24666 I flutter : ✅ Returning 45 messages
+10-22 16:35:30.441 24666 24666 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:35:30.518 24666 24666 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:35:30.519 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:35:30.519 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:35:30.519 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:30.550 24666 24666 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:35:30.550 24666 24666 I flutter : ✅ Returning 45 messages
+10-22 16:35:30.550 24666 24666 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:35:36.412 24666 24666 I flutter : 📷 New MMS received from +15627162080
+10-22 16:35:36.413 24666 24666 I flutter :    Text: Gxtuxjyx
+10-22 16:35:36.413 24666 24666 I flutter :    Images: 0
+10-22 16:35:37.914 24666 24666 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:35:37.916 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:37.990 24666 24666 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:35:37.992 24666 24666 I flutter : ✅ Returning 45 messages
+10-22 16:35:37.993 24666 24666 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:35:38.092 24666 24666 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:35:38.092 24666 24666 I flutter : 📱 Found 4 conversations
+10-22 16:35:38.093 24666 24666 I flutter : ✅ Loaded 4 threads
+10-22 16:35:38.094 24666 24666 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:35:38.121 24666 24666 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:35:38.121 24666 24666 I flutter : ✅ Returning 45 messages
+10-22 16:35:38.121 24666 24666 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:37:59.861 25302 25302 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:38:00.067 25302 25353 I flutter : The Dart VM service is listening on http://127.0.0.1:35605/2aIVoBYZqPk=/
+10-22 16:38:02.164 25302 25302 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:38:02.166 25302 25302 I flutter : 📱 Found 4 conversations
+10-22 16:38:02.175 25302 25302 I flutter : ✅ Loaded 4 threads
+10-22 16:38:05.599 25302 25302 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:38:21.482 25302 25302 I flutter : 📷 New MMS received from +15627162080
+10-22 16:38:21.483 25302 25302 I flutter :    Text: Gxtuxjyx
+10-22 16:38:21.484 25302 25302 I flutter :    Images: 0
+10-22 16:38:22.987 25302 25302 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:38:23.059 25302 25302 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:38:23.059 25302 25302 I flutter : 📱 Found 4 conversations
+10-22 16:38:23.059 25302 25302 I flutter : ✅ Loaded 4 threads
+10-22 16:38:28.943 25302 25302 I flutter : 📷 New MMS received from +15627162080
+10-22 16:38:28.943 25302 25302 I flutter :    Text: Gxtuxjyx
+10-22 16:38:28.943 25302 25302 I flutter :    Images: 0
+10-22 16:38:30.445 25302 25302 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:38:30.533 25302 25302 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:38:30.533 25302 25302 I flutter : 📱 Found 4 conversations
+10-22 16:38:30.533 25302 25302 I flutter : ✅ Loaded 4 threads
+10-22 16:40:29.347 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:29.349 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:29.350 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:40:36.041 25302 25302 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/7169aa70-f713-47b3-ba2d-49ad5d637295/41.jpg
+10-22 16:40:36.057 25302 25302 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:40:36.057 25302 25302 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:40:36.081 25302 25302 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/7169aa70-f713-47b3-ba2d-49ad5d637295/41.jpg
+10-22 16:40:36.116 25302 25302 I flutter : MMS send result: MMS compose intent launched
+10-22 16:40:36.619 25302 25302 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:40:36.658 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:36.659 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:36.659 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:40:36.794 25302 25302 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:40:36.795 25302 25302 I flutter : 📱 Found 4 conversations
+10-22 16:40:36.795 25302 25302 I flutter : ✅ Loaded 4 threads
+10-22 16:40:36.795 25302 25302 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:40:36.839 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:36.840 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:36.840 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:40:36.878 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:36.878 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:36.878 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:40:48.017 25302 25302 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/be99cae8-0af4-4d75-a567-ebc862b6be89/42.jpg
+10-22 16:40:48.033 25302 25302 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:40:48.033 25302 25302 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:40:48.033 25302 25302 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/be99cae8-0af4-4d75-a567-ebc862b6be89/42.jpg
+10-22 16:40:48.054 25302 25302 I flutter : MMS send result: MMS compose intent launched
+10-22 16:40:48.557 25302 25302 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:40:48.601 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:48.601 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:48.601 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:40:48.733 25302 25302 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:40:48.733 25302 25302 I flutter : 📱 Found 4 conversations
+10-22 16:40:48.734 25302 25302 I flutter : ✅ Loaded 4 threads
+10-22 16:40:48.735 25302 25302 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:40:48.767 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:48.767 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:48.767 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:40:48.870 25302 25302 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:40:48.871 25302 25302 I flutter : ✅ Returning 45 messages
+10-22 16:40:48.871 25302 25302 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:44:44.513 26226 26226 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:44:44.689 26226 26284 I flutter : The Dart VM service is listening on http://127.0.0.1:37259/QBD8Rlq4myU=/
+10-22 16:44:47.112 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:44:47.115 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:44:47.123 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:44:50.712 26226 26226 D MainActivity: ❌ User declined to set as default SMS app
+10-22 16:44:56.359 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:44:56.362 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:44:56.363 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:02.934 26226 26226 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/d7047ddf-cbc3-4468-bb8c-a61a24fbf27e/42.jpg
+10-22 16:45:02.952 26226 26226 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:45:02.952 26226 26226 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:45:02.961 26226 26226 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/d7047ddf-cbc3-4468-bb8c-a61a24fbf27e/42.jpg
+10-22 16:45:02.991 26226 26226 I flutter : MMS send result: MMS compose intent launched
+10-22 16:45:03.041 26226 26226 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:45:04.498 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:04.750 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:04.750 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:04.750 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:04.883 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:45:04.884 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:45:04.884 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:45:04.885 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:04.919 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:04.920 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:04.920 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:04.946 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:04.947 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:04.947 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:16.376 26226 26226 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/68db16c4-8366-47fc-8167-e07200177e74/43.jpg
+10-22 16:45:16.389 26226 26226 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:45:16.389 26226 26226 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:45:16.390 26226 26226 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/68db16c4-8366-47fc-8167-e07200177e74/43.jpg
+10-22 16:45:16.410 26226 26226 I flutter : MMS send result: MMS compose intent launched
+10-22 16:45:16.453 26226 26226 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:45:17.861 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:18.079 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:18.079 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:18.079 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:18.200 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:45:18.200 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:45:18.201 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:45:18.201 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:18.233 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:18.234 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:18.234 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:18.324 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:18.324 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:18.324 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:27.557 26226 26226 I flutter : 📷 New MMS received from +15627162080
+10-22 16:45:27.557 26226 26226 I flutter :    Text: Gxtuxjyx
+10-22 16:45:27.558 26226 26226 I flutter :    Images: 0
+10-22 16:45:29.060 26226 26226 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:45:29.060 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:29.111 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:29.112 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:29.112 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:29.198 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:45:29.198 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:45:29.199 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:45:29.199 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:29.221 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:29.222 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:29.222 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:32.882 26226 26226 I flutter : 📷 New MMS received from +15627162080
+10-22 16:45:32.882 26226 26226 I flutter :    Text: Gxtuxjyx
+10-22 16:45:32.882 26226 26226 I flutter :    Images: 0
+10-22 16:45:34.383 26226 26226 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:45:34.384 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:34.412 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:34.413 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:34.413 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:45:34.477 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:45:34.477 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:45:34.477 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:45:34.478 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:45:34.506 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:45:34.507 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:45:34.507 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:29.474 26226 26226 I flutter : 📷 New MMS received from +15627162080
+10-22 16:46:29.474 26226 26226 I flutter :    Text: Gxtuxjyx
+10-22 16:46:29.474 26226 26226 I flutter :    Images: 0
+10-22 16:46:30.977 26226 26226 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:46:30.978 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:31.022 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:31.023 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:31.023 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:31.125 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:46:31.125 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:46:31.125 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:46:31.126 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:31.161 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:31.161 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:31.162 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:31.801 26226 26226 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/75705ae1-7787-4a1f-8ba0-c65093e98d69/42.jpg
+10-22 16:46:31.814 26226 26226 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:46:31.814 26226 26226 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:46:31.815 26226 26226 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/75705ae1-7787-4a1f-8ba0-c65093e98d69/42.jpg
+10-22 16:46:31.839 26226 26226 I flutter : MMS send result: MMS compose intent launched
+10-22 16:46:31.890 26226 26226 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:46:33.329 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:33.561 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:33.561 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:33.561 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:33.641 26226 26226 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/75705ae1-7787-4a1f-8ba0-c65093e98d69/42.jpg
+10-22 16:46:33.655 26226 26226 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:46:33.655 26226 26226 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:46:33.656 26226 26226 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/75705ae1-7787-4a1f-8ba0-c65093e98d69/42.jpg
+10-22 16:46:33.675 26226 26226 I flutter : MMS send result: MMS compose intent launched
+10-22 16:46:33.709 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:46:33.709 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:46:33.709 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:46:33.709 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:33.819 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:33.819 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:33.819 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:33.847 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:33.847 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:33.847 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:33.887 26226 26226 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:46:35.347 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:35.563 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:35.563 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:35.563 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:35.681 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:46:35.682 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:46:35.682 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:46:35.683 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:35.712 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:35.712 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:35.712 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:35.787 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:35.787 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:35.787 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:44.057 26226 26226 D MainActivity: Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/61222f62-5386-4631-9d07-7ed867faf50c/41.jpg
+10-22 16:46:44.075 26226 26226 D MainActivity: Current default SMS app: null, Our package: com.example.sms_advanced
+10-22 16:46:44.075 26226 26226 W MainActivity: Not default SMS app, but attempting to send anyway...
+10-22 16:46:44.076 26226 26226 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/61222f62-5386-4631-9d07-7ed867faf50c/41.jpg
+10-22 16:46:44.099 26226 26226 I flutter : MMS send result: MMS compose intent launched
+10-22 16:46:44.148 26226 26226 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:46:45.592 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:45.785 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:45.785 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:45.785 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:45.909 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:46:45.909 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:46:45.909 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:46:45.910 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:45.936 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:45.936 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:45.936 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:46.022 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:46.022 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:46.022 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:53.942 26226 26226 I flutter : 📷 New MMS received from +15627162080
+10-22 16:46:53.942 26226 26226 I flutter :    Text: Gxtuxjyx
+10-22 16:46:53.942 26226 26226 I flutter :    Images: 0
+10-22 16:46:55.445 26226 26226 I flutter : ⏱️ Reloading threads after delay...
+10-22 16:46:55.446 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:55.487 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:55.487 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:55.487 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:46:55.546 26226 26226 I flutter : 📨 Loaded 103 total messages (57 sent, 46 received)
+10-22 16:46:55.546 26226 26226 I flutter : 📱 Found 4 conversations
+10-22 16:46:55.547 26226 26226 I flutter : ✅ Loaded 4 threads
+10-22 16:46:55.547 26226 26226 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:46:55.569 26226 26226 I flutter : 📬 Loaded 45 messages for +15627162080
+10-22 16:46:55.569 26226 26226 I flutter : ✅ Returning 45 messages
+10-22 16:46:55.569 26226 26226 I flutter : 💬 ChatScreen: Loaded 45 messages for conversation
+10-22 16:54:13.397 27981 27981 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 16:54:13.535 27981 28028 I flutter : The Dart VM service is listening on http://127.0.0.1:43565/Pr9bgITgTHQ=/
+10-22 16:56:04.909 27981 27981 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:56:05.096 27981 27981 I flutter : 📨 Loaded 104 total messages (58 sent, 46 received)
+10-22 16:56:05.096 27981 27981 I flutter : 📱 Found 4 conversations
+10-22 16:56:05.100 27981 27981 I flutter : ✅ Loaded 4 threads
+10-22 16:56:05.101 27981 27981 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:56:05.116 27981 27981 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:56:05.305 27981 27981 I flutter : 📨 Loaded 104 total messages (58 sent, 46 received)
+10-22 16:56:05.305 27981 27981 I flutter : 📱 Found 4 conversations
+10-22 16:56:05.305 27981 27981 I flutter : ✅ Loaded 4 threads
+10-22 16:56:05.305 27981 27981 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:56:20.285 27981 27981 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:56:20.286 27981 27981 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 16:56:38.206 27981 27981 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:56:38.240 27981 27981 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:56:38.240 27981 27981 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 16:56:38.366 27981 27981 I flutter : 📨 Loaded 105 total messages (59 sent, 46 received)
+10-22 16:56:38.366 27981 27981 I flutter : 📱 Found 4 conversations
+10-22 16:56:38.367 27981 27981 I flutter : ✅ Loaded 4 threads
+10-22 16:56:38.367 27981 27981 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 16:56:38.399 27981 27981 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:56:38.399 27981 27981 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 16:56:38.426 27981 27981 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 16:56:38.426 27981 27981 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:03:27.220 29599 29599 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:03:27.369 29599 29647 I flutter : The Dart VM service is listening on http://127.0.0.1:40821/rDTHSsj-UCE=/
+10-22 17:05:45.984 29992 29992 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:05:46.135 29992 30039 I flutter : The Dart VM service is listening on http://127.0.0.1:33747/g469nMsMIQ4=/
+10-22 17:08:24.542 31654 31654 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:08:24.726 31654 31712 I flutter : The Dart VM service is listening on http://127.0.0.1:34657/vP2GCrFt2Ug=/
+10-22 17:08:26.769 31654 31654 I flutter : 🔍 Checking default SMS app status...
+10-22 17:08:26.918 31654 31654 I flutter :    isDefault: false
+10-22 17:08:26.919 31654 31654 I flutter :    hasAskedBefore: false
+10-22 17:08:26.919 31654 31654 I flutter : 📱 First launch: prompting user to set as default SMS app
+10-22 17:08:27.133 31654 31654 I flutter : 📨 Loaded 105 total messages (59 sent, 46 received)
+10-22 17:08:27.133 31654 31654 I flutter : 📱 Found 4 conversations
+10-22 17:08:27.140 31654 31654 I flutter : ✅ Loaded 4 threads
+10-22 17:08:42.642 31654 31654 D MainActivity: ❌ User declined to set as default SMS app
+10-22 17:08:42.764 31654 31654 I flutter : 💾 Saved preference: user has been asked
+10-22 17:08:56.702 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:08:56.703 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:09:05.670 31654 31654 D MainActivity: 📤 Attempting to send MMS to 15627162080 with file: /data/user/0/com.example.sms_advanced/cache/43b8408a-2f4f-4921-82a3-f2399d447605/42.jpg
+10-22 17:09:05.689 31654 31654 D MainActivity: 📱 Default SMS app: null, Our package: com.example.sms_advanced
+10-22 17:09:05.689 31654 31654 W MainActivity: ⚠️ Could not determine default SMS app
+10-22 17:09:05.707 31654 31654 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/43b8408a-2f4f-4921-82a3-f2399d447605/42.jpg
+10-22 17:09:05.729 31654 31654 I flutter : MMS send result: MMS compose intent launched
+10-22 17:09:05.790 31654 31654 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:09:07.191 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:09:07.419 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:09:07.420 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:09:07.523 31654 31654 I flutter : 📨 Loaded 105 total messages (59 sent, 46 received)
+10-22 17:09:07.523 31654 31654 I flutter : 📱 Found 4 conversations
+10-22 17:09:07.523 31654 31654 I flutter : ✅ Loaded 4 threads
+10-22 17:09:07.523 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:09:07.547 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:09:07.547 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:09:07.565 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:09:07.565 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:09:35.318 31654 31654 I flutter : 📷 New MMS received from +15627162080
+10-22 17:09:35.319 31654 31654 I flutter :    Text: 
+10-22 17:09:35.319 31654 31654 I flutter :    Images: 1
+10-22 17:09:36.821 31654 31654 I flutter : ⏱️ Reloading threads after delay...
+10-22 17:09:36.821 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:09:36.848 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:09:36.848 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:09:36.915 31654 31654 I flutter : 📨 Loaded 105 total messages (59 sent, 46 received)
+10-22 17:09:36.915 31654 31654 I flutter : 📱 Found 4 conversations
+10-22 17:09:36.916 31654 31654 I flutter : ✅ Loaded 4 threads
+10-22 17:09:36.916 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:09:36.927 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:09:36.927 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:13:17.565 31654 31654 D MainActivity: 📤 Attempting to send MMS to 15627162080 with file: /data/user/0/com.example.sms_advanced/cache/06aa9199-d898-41e9-baff-3cb7c89d81a2/42.jpg
+10-22 17:13:17.577 31654 31654 D MainActivity: 📱 Default SMS app: null, Our package: com.example.sms_advanced
+10-22 17:13:17.577 31654 31654 W MainActivity: ⚠️ Could not determine default SMS app
+10-22 17:13:17.578 31654 31654 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/06aa9199-d898-41e9-baff-3cb7c89d81a2/42.jpg
+10-22 17:13:17.613 31654 31654 I flutter : MMS send result: MMS compose intent launched
+10-22 17:13:17.655 31654 31654 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:13:19.089 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:13:19.286 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:13:19.286 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:13:19.349 31654 31654 D MainActivity: 📤 Attempting to send MMS to 15627162080 with file: /data/user/0/com.example.sms_advanced/cache/06aa9199-d898-41e9-baff-3cb7c89d81a2/42.jpg
+10-22 17:13:19.363 31654 31654 D MainActivity: 📱 Default SMS app: null, Our package: com.example.sms_advanced
+10-22 17:13:19.363 31654 31654 W MainActivity: ⚠️ Could not determine default SMS app
+10-22 17:13:19.363 31654 31654 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/06aa9199-d898-41e9-baff-3cb7c89d81a2/42.jpg
+10-22 17:13:19.382 31654 31654 I flutter : MMS send result: MMS compose intent launched
+10-22 17:13:19.422 31654 31654 I flutter : 📨 Loaded 105 total messages (59 sent, 46 received)
+10-22 17:13:19.422 31654 31654 I flutter : 📱 Found 4 conversations
+10-22 17:13:19.422 31654 31654 I flutter : ✅ Loaded 4 threads
+10-22 17:13:19.422 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:13:19.461 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:13:19.461 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:13:19.538 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:13:19.538 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:13:19.564 31654 31654 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:13:20.943 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:13:21.172 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:13:21.172 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:13:21.256 31654 31654 I flutter : 📨 Loaded 105 total messages (59 sent, 46 received)
+10-22 17:13:21.256 31654 31654 I flutter : 📱 Found 4 conversations
+10-22 17:13:21.256 31654 31654 I flutter : ✅ Loaded 4 threads
+10-22 17:13:21.256 31654 31654 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:13:21.275 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:13:21.276 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:13:21.346 31654 31654 I flutter : 📬 Loaded 0 messages for 15627162080
+10-22 17:13:21.346 31654 31654 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:21:25.154   466   466 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:21:25.303   466   547 I flutter : The Dart VM service is listening on http://127.0.0.1:38657/V682EvGAKko=/
+10-22 17:21:27.209   466   466 I flutter : 🔍 Checking default SMS app status...
+10-22 17:21:27.383   466   466 I flutter :    isDefault: false
+10-22 17:21:27.383   466   466 I flutter :    hasAskedBefore: true
+10-22 17:21:27.384   466   466 I flutter : ⏭️ User was already asked before, not prompting again
+10-22 17:21:29.854   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:21:29.871   466   466 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:21:29.879   466   466 I flutter : 📱 Found 5 conversations
+10-22 17:21:29.889   466   466 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:22:19.322   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:22:19.347   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:22:19.348   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:22:19.348   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:22:54.184   466   466 I flutter : 📷 New MMS received from +15627162080
+10-22 17:22:54.185   466   466 I flutter :    Text: 
+10-22 17:22:54.186   466   466 I flutter :    Images: 1
+10-22 17:22:55.690   466   466 I flutter : ⏱️ Reloading threads after delay...
+10-22 17:22:55.691   466   466 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:22:58.112   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:22:58.174   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:22:58.175   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:22:58.175   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:23:00.837   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:23:00.842   466   466 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:23:00.843   466   466 I flutter : 📱 Found 5 conversations
+10-22 17:23:00.844   466   466 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:23:00.844   466   466 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:23:03.443   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:23:03.448   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:23:03.449   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:23:03.449   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:23:10.778   466   466 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/8a91de8b-bb83-4385-84f1-e033af03e624/41.jpg
+10-22 17:23:10.792   466   466 D MainActivity: 📱 Default SMS app: null, Our package: com.example.sms_advanced
+10-22 17:23:10.792   466   466 W MainActivity: ⚠️ Could not determine default SMS app
+10-22 17:23:10.804   466   466 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/8a91de8b-bb83-4385-84f1-e033af03e624/41.jpg
+10-22 17:23:10.826   466   466 I flutter : MMS send result: MMS compose intent launched
+10-22 17:23:10.877   466   466 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:23:12.353   466   466 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:23:15.048   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:23:15.055   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:23:15.057   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:23:15.057   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:23:17.480   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:23:17.484   466   466 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:23:17.486   466   466 I flutter : 📱 Found 5 conversations
+10-22 17:23:17.487   466   466 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:23:17.487   466   466 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:23:20.008   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:23:20.014   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:23:20.015   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:23:20.015   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:23:22.348   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:23:22.388   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:23:22.388   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:23:22.388   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:25:36.446   466   466 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/cdb82cae-051d-4d30-840f-9963ed6b7f28/41.jpg
+10-22 17:25:36.462   466   466 D MainActivity: 📱 Default SMS app: null, Our package: com.example.sms_advanced
+10-22 17:25:36.462   466   466 W MainActivity: ⚠️ Could not determine default SMS app
+10-22 17:25:36.463   466   466 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/cdb82cae-051d-4d30-840f-9963ed6b7f28/41.jpg
+10-22 17:25:36.491   466   466 I flutter : MMS send result: MMS compose intent launched
+10-22 17:25:36.541   466   466 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:25:37.957   466   466 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:25:40.601   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:25:40.605   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:25:40.606   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:25:40.606   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:25:43.139   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:25:43.143   466   466 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:25:43.144   466   466 I flutter : 📱 Found 5 conversations
+10-22 17:25:43.145   466   466 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:25:43.145   466   466 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:25:45.708   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:25:45.715   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:25:45.715   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:25:45.715   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:25:48.091   466   466 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:25:48.096   466   466 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:25:48.096   466   466 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:25:48.096   466   466 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:33:38.615  3722  3722 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:33:38.793  3722  3809 I flutter : The Dart VM service is listening on http://127.0.0.1:44259/HWjIRi8lq4o=/
+10-22 17:36:19.872  3722  3722 I flutter : 📤 _sendMessage called
+10-22 17:36:19.876  3722  3722 I flutter :    Message: "Itzjgzjgz"
+10-22 17:36:19.876  3722  3722 I flutter :    Address: 15627162080
+10-22 17:36:19.876  3722  3722 I flutter :    Attachments: 0
+10-22 17:36:19.877  3722  3722 I flutter :    💬 Sending SMS
+10-22 17:36:20.572  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:36:23.125  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:36:23.172  3722  3722 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:36:23.180  3722  3722 I flutter : 📱 Found 5 conversations
+10-22 17:36:23.196  3722  3722 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:36:23.197  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:36:23.197  3722  3722 I flutter :    ✅ Message sent, clearing UI
+10-22 17:36:23.221  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:36:25.990  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:36:26.001  3722  3722 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:36:26.004  3722  3722 I flutter : 📱 Found 5 conversations
+10-22 17:36:26.004  3722  3722 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:36:26.005  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:36:45.794  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:36:45.801  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:36:45.803  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:36:45.804  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:36:50.302  3722  3722 I flutter : 📤 _sendMessage called
+10-22 17:36:50.302  3722  3722 I flutter :    Message: "Jchxhc"
+10-22 17:36:50.302  3722  3722 I flutter :    Address: +15627162080
+10-22 17:36:50.303  3722  3722 I flutter :    Attachments: 0
+10-22 17:36:50.303  3722  3722 I flutter :    💬 Sending SMS
+10-22 17:36:50.855  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:36:53.472  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:36:53.505  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:36:53.506  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:36:53.506  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:36:56.069  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:36:56.075  3722  3722 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:36:56.076  3722  3722 I flutter : 📱 Found 5 conversations
+10-22 17:36:56.077  3722  3722 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:36:56.077  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:36:56.078  3722  3722 I flutter :    ✅ Message sent, clearing UI
+10-22 17:36:58.709  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:36:58.715  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:36:58.715  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:36:58.716  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:37:01.371  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:01.375  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:37:01.376  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:37:01.376  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:37:11.749  3722  3722 I flutter : 📷 New MMS received from +15627162080
+10-22 17:37:11.750  3722  3722 I flutter :    Text: 
+10-22 17:37:11.752  3722  3722 I flutter :    Images: 1
+10-22 17:37:13.254  3722  3722 I flutter : ⏱️ Reloading threads after delay...
+10-22 17:37:13.254  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:37:15.909  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:15.936  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:37:15.937  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:37:15.937  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:37:19.421  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:19.428  3722  3722 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:37:19.430  3722  3722 I flutter : 📱 Found 5 conversations
+10-22 17:37:19.431  3722  3722 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:37:19.431  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:37:22.163  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:22.174  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:37:22.176  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:37:22.176  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:37:24.471  3722  3722 I flutter : 📤 _sendMessage called
+10-22 17:37:24.471  3722  3722 I flutter :    Message: ""
+10-22 17:37:24.472  3722  3722 I flutter :    Address: +15627162080
+10-22 17:37:24.472  3722  3722 I flutter :    Attachments: 1
+10-22 17:37:24.472  3722  3722 I flutter :    🖼️ Sending MMS with 1 attachment(s)
+10-22 17:37:24.476  3722  3722 I flutter : 🚀 sendMms called with: address=+15627162080, body=, attachments=1
+10-22 17:37:24.476  3722  3722 I flutter :    Sending MMS via native channel with 1 attachment(s)
+10-22 17:37:24.476  3722  3722 I flutter :    📎 Attachment path: /data/user/0/com.example.sms_advanced/cache/b952bc7c-2f9e-4a4f-aaae-070c9ed90058/41.jpg
+10-22 17:37:24.490  3722  3722 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/b952bc7c-2f9e-4a4f-aaae-070c9ed90058/41.jpg
+10-22 17:37:24.513  3722  3722 D MainActivity: 📱 Default SMS app: null, Our package: com.example.sms_advanced
+10-22 17:37:24.513  3722  3722 W MainActivity: ⚠️ Could not determine default SMS app
+10-22 17:37:24.528  3722  3722 D MainActivity: FileProvider URI: content://com.example.sms_advanced.fileprovider/cache/b952bc7c-2f9e-4a4f-aaae-070c9ed90058/41.jpg
+10-22 17:37:24.549  3722  3722 I flutter :    ✅ MMS send result: MMS compose intent launched
+10-22 17:37:24.601  3722  3722 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:37:26.131  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:37:28.999  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:29.005  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:37:29.005  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:37:29.005  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:37:31.773  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:31.778  3722  3722 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:37:31.779  3722  3722 I flutter : 📱 Found 5 conversations
+10-22 17:37:31.779  3722  3722 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:37:31.780  3722  3722 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:37:31.781  3722  3722 I flutter :    ✅ Message sent, clearing UI
+10-22 17:37:34.464  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:34.471  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:37:34.471  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:37:34.471  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:37:37.224  3722  3722 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:37:37.229  3722  3722 I flutter : 📬 Loaded 45 SMS + 27 MMS for +15627162080
+10-22 17:37:37.229  3722  3722 I flutter : ✅ Returning 72 messages (SMS + MMS)
+10-22 17:37:37.230  3722  3722 I flutter : 💬 ChatScreen: Loaded 72 messages for conversation
+10-22 17:39:50.879  6607  6607 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:39:51.042  6607  6732 I flutter : The Dart VM service is listening on http://127.0.0.1:35705/emvSp6Oex3Y=/
+10-22 17:39:53.172  6607  6607 I flutter : 🔍 Checking default SMS app status...
+10-22 17:39:53.278  6607  6607 I flutter :    isDefault: false
+10-22 17:39:53.279  6607  6607 I flutter :    hasAskedBefore: false
+10-22 17:39:53.279  6607  6607 I flutter : 📱 First launch: prompting user to set as default SMS app
+10-22 17:39:56.045  6607  6607 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:39:56.058  6607  6607 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:39:56.064  6607  6607 I flutter : 📱 Found 5 conversations
+10-22 17:39:56.069  6607  6607 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:40:05.645  6607  6607 D MainActivity: ❌ User declined to set as default SMS app
+10-22 17:40:05.847  6607  6607 I flutter : 💾 Saved preference: user has been asked
+10-22 17:40:29.833  7070  7070 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:40:29.992  7070  7142 I flutter : The Dart VM service is listening on http://127.0.0.1:39841/v_R6phxPq8E=/
+10-22 17:40:31.982  7070  7070 I flutter : 🔍 Checking default SMS app status...
+10-22 17:40:32.127  7070  7070 I flutter :    isDefault: false
+10-22 17:40:32.128  7070  7070 I flutter :    hasAskedBefore: true
+10-22 17:40:32.128  7070  7070 I flutter : ⏭️ User was already asked before, not prompting again
+10-22 17:40:34.764  7070  7070 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:40:34.780  7070  7070 I flutter : 📨 Loaded 105 SMS + 105 MMS
+10-22 17:40:34.786  7070  7070 I flutter : 📱 Found 5 conversations
+10-22 17:40:34.793  7070  7070 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:41:04.429  7070  7070 I flutter : 📱 New SMS received from +15627162080: Utxigxjg c
+10-22 17:41:04.469  7070  7070 D MainActivity: ✅ Saved SMS to database with ID: 106
+10-22 17:41:04.470  7070  7070 I flutter : ✅ Saved to database with ID: 106
+10-22 17:41:04.974  7070  7070 I flutter : ⏱️ Reloading threads...
+10-22 17:41:07.540  7070  7070 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:41:07.594  7070  7070 I flutter : 📨 Loaded 106 SMS + 105 MMS
+10-22 17:41:07.598  7070  7070 I flutter : 📱 Found 5 conversations
+10-22 17:41:07.599  7070  7070 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:41:20.111  7070  7070 I flutter : 📷 New MMS received from +15627162080
+10-22 17:41:20.112  7070  7070 I flutter :    Text: 
+10-22 17:41:20.113  7070  7070 I flutter :    Images: 1
+10-22 17:41:21.616  7070  7070 I flutter : ⏱️ Reloading threads after delay...
+10-22 17:41:24.045  7070  7070 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:41:24.062  7070  7070 I flutter : 📨 Loaded 106 SMS + 105 MMS
+10-22 17:41:24.064  7070  7070 I flutter : 📱 Found 5 conversations
+10-22 17:41:24.065  7070  7070 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:41:40.777  7070  7070 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:41:40.784  7070  7070 I flutter : 📬 Loaded 46 SMS + 27 MMS for +15627162080
+10-22 17:41:40.785  7070  7070 I flutter : ✅ Returning 73 messages (SMS + MMS)
+10-22 17:41:40.786  7070  7070 I flutter : 💬 ChatScreen: Loaded 73 messages for conversation
+10-22 17:41:48.529  7070  7070 I flutter : 📤 _sendMessage called
+10-22 17:41:48.530  7070  7070 I flutter :    Message: ""
+10-22 17:41:48.530  7070  7070 I flutter :    Address: +15627162080
+10-22 17:41:48.531  7070  7070 I flutter :    Attachments: 1
+10-22 17:41:48.531  7070  7070 I flutter :    🖼️ Sending MMS with 1 attachment(s)
+10-22 17:41:48.537  7070  7070 I flutter : 🚀 sendMms called with: address=+15627162080, body=, attachments=1
+10-22 17:41:48.538  7070  7070 I flutter :    Sending MMS via native channel with 1 attachment(s)
+10-22 17:41:48.538  7070  7070 I flutter :    📎 Attachment path: /data/user/0/com.example.sms_advanced/cache/c0005769-f281-496b-8941-6bb458ff78e0/42.jpg
+10-22 17:41:48.576  7070  7070 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/c0005769-f281-496b-8941-6bb458ff78e0/42.jpg
+10-22 17:41:48.598  7070  7070 E MainActivity: ❌ Not default SMS app! Cannot send MMS.
+10-22 17:41:48.601  7070  7070 I flutter : ❌ Error sending MMS: PlatformException(NOT_DEFAULT_APP, Must be default SMS app to send MMS, null, null)
+10-22 17:41:48.602  7070  7070 I flutter :    ❌ Error in _sendMessage: PlatformException(NOT_DEFAULT_APP, Must be default SMS app to send MMS, null, null)
+10-22 17:45:19.321  7845  7845 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:45:19.481  7845  7898 I flutter : The Dart VM service is listening on http://127.0.0.1:41977/1W20F1jJg2Q=/
+10-22 17:45:21.592  7845  7845 I flutter : 🔍 Checking default SMS app status...
+10-22 17:45:21.677  7845  7845 I flutter :    isDefault: true
+10-22 17:45:21.677  7845  7845 I flutter : ✅ App is already the default SMS app
+10-22 17:45:24.501  7845  7845 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:45:24.532  7845  7845 I flutter : 📨 Loaded 106 SMS + 105 MMS
+10-22 17:45:24.539  7845  7845 I flutter : 📱 Found 5 conversations
+10-22 17:45:24.547  7845  7845 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:45:43.503  7845  7845 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:45:43.512  7845  7845 I flutter : 📬 Loaded 46 SMS + 27 MMS for +15627162080
+10-22 17:45:43.513  7845  7845 I flutter : ✅ Returning 73 messages (SMS + MMS)
+10-22 17:45:43.514  7845  7845 I flutter : 💬 ChatScreen: Loaded 73 messages for conversation
+10-22 17:45:51.057  7845  7845 I flutter : 📤 _sendMessage called
+10-22 17:45:51.058  7845  7845 I flutter :    Message: "David"
+10-22 17:45:51.058  7845  7845 I flutter :    Address: +15627162080
+10-22 17:45:51.058  7845  7845 I flutter :    Attachments: 0
+10-22 17:45:51.059  7845  7845 I flutter :    💬 Sending SMS
+10-22 17:45:51.711  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:45:54.586  7845  7845 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:45:54.649  7845  7845 I flutter : 📬 Loaded 46 SMS + 27 MMS for +15627162080
+10-22 17:45:54.650  7845  7845 I flutter : ✅ Returning 73 messages (SMS + MMS)
+10-22 17:45:54.650  7845  7845 I flutter : 💬 ChatScreen: Loaded 73 messages for conversation
+10-22 17:45:57.514  7845  7845 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:45:57.519  7845  7845 I flutter : 📨 Loaded 106 SMS + 105 MMS
+10-22 17:45:57.521  7845  7845 I flutter : 📱 Found 5 conversations
+10-22 17:45:57.523  7845  7845 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:45:57.523  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:45:57.525  7845  7845 I flutter :    ✅ Message sent, clearing UI
+10-22 17:46:00.454  7845  7845 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:46:00.462  7845  7845 I flutter : 📬 Loaded 46 SMS + 27 MMS for +15627162080
+10-22 17:46:00.463  7845  7845 I flutter : ✅ Returning 73 messages (SMS + MMS)
+10-22 17:46:00.463  7845  7845 I flutter : 💬 ChatScreen: Loaded 73 messages for conversation
+10-22 17:46:03.277  7845  7845 D MainActivity: 📬 Loaded 105 MMS messages
+10-22 17:46:03.284  7845  7845 I flutter : 📬 Loaded 46 SMS + 27 MMS for +15627162080
+10-22 17:46:03.285  7845  7845 I flutter : ✅ Returning 73 messages (SMS + MMS)
+10-22 17:46:03.285  7845  7845 I flutter : 💬 ChatScreen: Loaded 73 messages for conversation
+10-22 17:46:08.860  7845  7845 I flutter : 📤 _sendMessage called
+10-22 17:46:08.860  7845  7845 I flutter :    Message: ""
+10-22 17:46:08.860  7845  7845 I flutter :    Address: +15627162080
+10-22 17:46:08.860  7845  7845 I flutter :    Attachments: 1
+10-22 17:46:08.860  7845  7845 I flutter :    🖼️ Sending MMS with 1 attachment(s)
+10-22 17:46:08.862  7845  7845 I flutter : 🚀 sendMms called with: address=+15627162080, body=, attachments=1
+10-22 17:46:08.862  7845  7845 I flutter :    Sending MMS via native channel with 1 attachment(s)
+10-22 17:46:08.862  7845  7845 I flutter :    📎 Attachment path: /data/user/0/com.example.sms_advanced/cache/b38d1fe6-555d-4d8f-9dce-041dd13d99c6/42.jpg
+10-22 17:46:08.881  7845  7845 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/b38d1fe6-555d-4d8f-9dce-041dd13d99c6/42.jpg
+10-22 17:46:08.882  7845  7845 D MainActivity: 📱 Default SMS check: true (Android 35)
+10-22 17:46:08.882  7845  7845 D MainActivity: ✅ We are the default SMS app, proceeding with MMS send
+10-22 17:46:08.891  7845  7845 D MainActivity: 📎 Image URI: content://com.example.sms_advanced.fileprovider/cache/b38d1fe6-555d-4d8f-9dce-041dd13d99c6/42.jpg
+10-22 17:46:08.891  7845  7845 D MainActivity: 📏 Image size: 3573262 bytes
+10-22 17:46:08.891  7845  7845 D MainActivity: 💾 Writing MMS to database...
+10-22 17:46:08.938  7845  7845 D MainActivity:    MMS ID: 114
+10-22 17:46:08.967  7845  7845 D MainActivity:    Added image part (3573262 bytes)
+10-22 17:46:08.969  7845  7845 D MainActivity: ✅ MMS written to database and send triggered
+10-22 17:46:08.969  7845  7845 D MainActivity: ✅ MMS written to database with ID: 114
+10-22 17:46:08.971  7845  7845 I flutter :    ✅ MMS send result: MMS queued for sending with ID: 114
+10-22 17:46:09.474  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:46:12.275  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:12.310  7845  7845 I flutter : 📬 Loaded 46 SMS + 28 MMS for +15627162080
+10-22 17:46:12.311  7845  7845 I flutter : ✅ Returning 74 messages (SMS + MMS)
+10-22 17:46:12.311  7845  7845 I flutter : 💬 ChatScreen: Loaded 74 messages for conversation
+10-22 17:46:15.107  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:15.112  7845  7845 I flutter : 📨 Loaded 106 SMS + 106 MMS
+10-22 17:46:15.115  7845  7845 I flutter : 📱 Found 5 conversations
+10-22 17:46:15.116  7845  7845 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:46:15.116  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:46:15.117  7845  7845 I flutter :    ✅ Message sent, clearing UI
+10-22 17:46:17.991  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:18.000  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:46:18.001  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:46:18.001  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:46:20.816  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:20.822  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:46:20.822  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:46:20.822  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:46:41.649  7845  7845 I flutter : 📷 New MMS received from +15627162080
+10-22 17:46:41.650  7845  7845 I flutter :    Text: 
+10-22 17:46:41.651  7845  7845 I flutter :    Images: 1
+10-22 17:46:43.154  7845  7845 I flutter : ⏱️ Reloading threads after delay...
+10-22 17:46:43.155  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:46:45.888  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:45.924  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:46:45.924  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:46:45.924  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:46:48.971  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:48.978  7845  7845 I flutter : 📨 Loaded 106 SMS + 106 MMS
+10-22 17:46:48.980  7845  7845 I flutter : 📱 Found 5 conversations
+10-22 17:46:48.981  7845  7845 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:46:48.981  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:46:52.218  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:52.254  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:46:52.254  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:46:52.254  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:46:55.059  7845  7845 I flutter : 📤 _sendMessage called
+10-22 17:46:55.060  7845  7845 I flutter :    Message: "Kgzkgzkg"
+10-22 17:46:55.060  7845  7845 I flutter :    Address: +15627162080
+10-22 17:46:55.060  7845  7845 I flutter :    Attachments: 0
+10-22 17:46:55.060  7845  7845 I flutter :    💬 Sending SMS
+10-22 17:46:55.616  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:46:58.625  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:46:58.651  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:46:58.651  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:46:58.651  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:47:01.719  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:47:01.724  7845  7845 I flutter : 📨 Loaded 106 SMS + 106 MMS
+10-22 17:47:01.728  7845  7845 I flutter : 📱 Found 5 conversations
+10-22 17:47:01.729  7845  7845 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:47:01.729  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:47:01.730  7845  7845 I flutter :    ✅ Message sent, clearing UI
+10-22 17:47:04.817  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:47:04.824  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:47:04.824  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:47:04.824  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:47:07.789  7845  7845 D MainActivity: 📬 Loaded 106 MMS messages
+10-22 17:47:07.812  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:47:07.812  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:47:07.812  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:47:15.091  7845  7845 I flutter : 📤 _sendMessage called
+10-22 17:47:15.091  7845  7845 I flutter :    Message: ""
+10-22 17:47:15.091  7845  7845 I flutter :    Address: +15627162080
+10-22 17:47:15.092  7845  7845 I flutter :    Attachments: 1
+10-22 17:47:15.092  7845  7845 I flutter :    🖼️ Sending MMS with 1 attachment(s)
+10-22 17:47:15.092  7845  7845 I flutter : 🚀 sendMms called with: address=+15627162080, body=, attachments=1
+10-22 17:47:15.092  7845  7845 I flutter :    Sending MMS via native channel with 1 attachment(s)
+10-22 17:47:15.092  7845  7845 I flutter :    📎 Attachment path: /data/user/0/com.example.sms_advanced/cache/0d526a8f-d949-4c20-9771-3cca6bcdf1a6/42.jpg
+10-22 17:47:15.106  7845  7845 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/0d526a8f-d949-4c20-9771-3cca6bcdf1a6/42.jpg
+10-22 17:47:15.106  7845  7845 D MainActivity: 📱 Default SMS check: true (Android 35)
+10-22 17:47:15.107  7845  7845 D MainActivity: ✅ We are the default SMS app, proceeding with MMS send
+10-22 17:47:15.108  7845  7845 D MainActivity: 📎 Image URI: content://com.example.sms_advanced.fileprovider/cache/0d526a8f-d949-4c20-9771-3cca6bcdf1a6/42.jpg
+10-22 17:47:15.108  7845  7845 D MainActivity: 📏 Image size: 3573262 bytes
+10-22 17:47:15.108  7845  7845 D MainActivity: 💾 Writing MMS to database...
+10-22 17:47:15.144  7845  7845 D MainActivity:    MMS ID: 115
+10-22 17:47:15.172  7845  7845 D MainActivity:    Added image part (3573262 bytes)
+10-22 17:47:15.173  7845  7845 D MainActivity: ✅ MMS written to database and send triggered
+10-22 17:47:15.173  7845  7845 D MainActivity: ✅ MMS written to database with ID: 115
+10-22 17:47:15.176  7845  7845 I flutter :    ✅ MMS send result: MMS queued for sending with ID: 115
+10-22 17:47:15.677  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:47:18.587  7845  7845 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:47:18.612  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:47:18.612  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:47:18.612  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:47:21.450  7845  7845 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:47:21.470  7845  7845 I flutter : 📨 Loaded 106 SMS + 107 MMS
+10-22 17:47:21.472  7845  7845 I flutter : 📱 Found 5 conversations
+10-22 17:47:21.473  7845  7845 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:47:21.473  7845  7845 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:47:21.474  7845  7845 I flutter :    ✅ Message sent, clearing UI
+10-22 17:47:24.472  7845  7845 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:47:24.479  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:47:24.479  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:47:24.479  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:47:27.240  7845  7845 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:47:27.244  7845  7845 I flutter : 📬 Loaded 0 SMS + 0 MMS for 15627162080
+10-22 17:47:27.245  7845  7845 I flutter : ✅ Returning 0 messages (SMS + MMS)
+10-22 17:47:27.245  7845  7845 I flutter : 💬 ChatScreen: Loaded 0 messages for conversation
+10-22 17:49:15.474  8719  8719 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(60)] Using the Impeller rendering backend (Vulkan).
+10-22 17:49:15.663  8719  8769 I flutter : The Dart VM service is listening on http://127.0.0.1:40613/0VCPtRzcH-o=/
+10-22 17:49:17.846  8719  8719 I flutter : 🔍 Checking default SMS app status...
+10-22 17:49:17.994  8719  8719 I flutter :    isDefault: true
+10-22 17:49:17.994  8719  8719 I flutter : ✅ App is already the default SMS app
+10-22 17:49:21.026  8719  8719 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:49:21.041  8719  8719 I flutter : 📨 Loaded 106 SMS + 107 MMS
+10-22 17:49:21.048  8719  8719 I flutter : 📱 Found 5 conversations
+10-22 17:49:21.055  8719  8719 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:49:48.788  8719  8719 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:49:48.799  8719  8719 I flutter : 📬 Loaded 46 SMS + 29 MMS for +15627162080
+10-22 17:49:48.801  8719  8719 I flutter : ✅ Returning 75 messages (SMS + MMS)
+10-22 17:49:48.801  8719  8719 I flutter : 💬 ChatScreen: Loaded 75 messages for conversation
+10-22 17:50:31.265  8719  8719 I flutter : 📤 _sendMessage called
+10-22 17:50:31.266  8719  8719 I flutter :    Message: "pierre"
+10-22 17:50:31.266  8719  8719 I flutter :    Address: +15627162080
+10-22 17:50:31.266  8719  8719 I flutter :    Attachments: 0
+10-22 17:50:31.266  8719  8719 I flutter :    💬 Sending SMS
+10-22 17:50:31.909  8719  8719 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:50:34.818  8719  8719 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:50:34.873  8719  8719 I flutter : 📬 Loaded 46 SMS + 29 MMS for +15627162080
+10-22 17:50:34.876  8719  8719 I flutter : ✅ Returning 75 messages (SMS + MMS)
+10-22 17:50:34.877  8719  8719 I flutter : 💬 ChatScreen: Loaded 75 messages for conversation
+10-22 17:50:37.851  8719  8719 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:50:37.858  8719  8719 I flutter : 📨 Loaded 106 SMS + 107 MMS
+10-22 17:50:37.860  8719  8719 I flutter : 📱 Found 5 conversations
+10-22 17:50:37.861  8719  8719 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:50:37.861  8719  8719 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:50:37.863  8719  8719 I flutter :    ✅ Message sent, clearing UI
+10-22 17:50:40.850  8719  8719 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:50:40.857  8719  8719 I flutter : 📬 Loaded 46 SMS + 29 MMS for +15627162080
+10-22 17:50:40.858  8719  8719 I flutter : ✅ Returning 75 messages (SMS + MMS)
+10-22 17:50:40.858  8719  8719 I flutter : 💬 ChatScreen: Loaded 75 messages for conversation
+10-22 17:50:43.857  8719  8719 D MainActivity: 📬 Loaded 107 MMS messages
+10-22 17:50:43.864  8719  8719 I flutter : 📬 Loaded 46 SMS + 29 MMS for +15627162080
+10-22 17:50:43.865  8719  8719 I flutter : ✅ Returning 75 messages (SMS + MMS)
+10-22 17:50:43.865  8719  8719 I flutter : 💬 ChatScreen: Loaded 75 messages for conversation
+10-22 17:50:49.552  8719  8719 I flutter : 📤 _sendMessage called
+10-22 17:50:49.552  8719  8719 I flutter :    Message: ""
+10-22 17:50:49.552  8719  8719 I flutter :    Address: +15627162080
+10-22 17:50:49.553  8719  8719 I flutter :    Attachments: 1
+10-22 17:50:49.553  8719  8719 I flutter :    🖼️ Sending MMS with 1 attachment(s)
+10-22 17:50:49.554  8719  8719 I flutter : 🚀 sendMms called with: address=+15627162080, body=, attachments=1
+10-22 17:50:49.555  8719  8719 I flutter :    Sending MMS via native channel with 1 attachment(s)
+10-22 17:50:49.555  8719  8719 I flutter :    📎 Attachment path: /data/user/0/com.example.sms_advanced/cache/9e5decf3-8c85-4ea6-94bc-91abbe1a1ceb/43.jpg
+10-22 17:50:49.569  8719  8719 D MainActivity: 📤 Attempting to send MMS to +15627162080 with file: /data/user/0/com.example.sms_advanced/cache/9e5decf3-8c85-4ea6-94bc-91abbe1a1ceb/43.jpg
+10-22 17:50:49.570  8719  8719 D MainActivity: 📱 Default SMS check: true (Android 35)
+10-22 17:50:49.570  8719  8719 D MainActivity: ✅ We are the default SMS app, proceeding with MMS send
+10-22 17:50:49.579  8719  8719 D MainActivity: 📎 Image URI: content://com.example.sms_advanced.fileprovider/cache/9e5decf3-8c85-4ea6-94bc-91abbe1a1ceb/43.jpg
+10-22 17:50:49.579  8719  8719 D MainActivity: 📏 Image size: 2762316 bytes
+10-22 17:50:49.579  8719  8719 D MainActivity: 💾 Writing MMS to database...
+10-22 17:50:49.611  8719  8719 D MainActivity:    MMS ID: 116
+10-22 17:50:49.621  8719  8719 D MainActivity: ✅ MMS written to database and send triggered
+10-22 17:50:49.621  8719  8719 D MainActivity: ✅ MMS written to database with ID: 116
+10-22 17:50:49.623  8719  8719 I flutter :    ✅ MMS send result: MMS queued for sending with ID: 116
+10-22 17:50:50.124  8719  8719 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:50:53.103  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:50:53.135  8719  8719 I flutter : 📬 Loaded 46 SMS + 30 MMS for +15627162080
+10-22 17:50:53.137  8719  8719 I flutter : ✅ Returning 76 messages (SMS + MMS)
+10-22 17:50:53.137  8719  8719 I flutter : 💬 ChatScreen: Loaded 76 messages for conversation
+10-22 17:50:56.222  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:50:56.287  8719  8719 I flutter : 📨 Loaded 106 SMS + 108 MMS
+10-22 17:50:56.288  8719  8719 I flutter : 📱 Found 5 conversations
+10-22 17:50:56.290  8719  8719 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:50:56.290  8719  8719 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:50:56.291  8719  8719 I flutter :    ✅ Message sent, clearing UI
+10-22 17:50:59.371  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:50:59.377  8719  8719 I flutter : 📬 Loaded 46 SMS + 30 MMS for +15627162080
+10-22 17:50:59.378  8719  8719 I flutter : ✅ Returning 76 messages (SMS + MMS)
+10-22 17:50:59.378  8719  8719 I flutter : 💬 ChatScreen: Loaded 76 messages for conversation
+10-22 17:51:02.560  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:51:02.566  8719  8719 I flutter : 📬 Loaded 46 SMS + 30 MMS for +15627162080
+10-22 17:51:02.567  8719  8719 I flutter : ✅ Returning 76 messages (SMS + MMS)
+10-22 17:51:02.567  8719  8719 I flutter : 💬 ChatScreen: Loaded 76 messages for conversation
+10-22 17:51:05.495  8719  8719 I flutter : 📷 New MMS received from +15627162080
+10-22 17:51:05.496  8719  8719 I flutter :    Text: 
+10-22 17:51:05.497  8719  8719 I flutter :    Images: 1
+10-22 17:51:07.000  8719  8719 I flutter : ⏱️ Reloading threads after delay...
+10-22 17:51:07.001  8719  8719 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:51:09.961  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:51:09.991  8719  8719 I flutter : 📬 Loaded 46 SMS + 30 MMS for +15627162080
+10-22 17:51:09.992  8719  8719 I flutter : ✅ Returning 76 messages (SMS + MMS)
+10-22 17:51:09.992  8719  8719 I flutter : 💬 ChatScreen: Loaded 76 messages for conversation
+10-22 17:51:13.034  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:51:13.042  8719  8719 I flutter : 📨 Loaded 106 SMS + 108 MMS
+10-22 17:51:13.043  8719  8719 I flutter : 📱 Found 5 conversations
+10-22 17:51:13.044  8719  8719 I flutter : ✅ Loaded 5 threads (with MMS)
+10-22 17:51:13.044  8719  8719 I flutter : 🔄 ChatScreen: Service updated, reloading messages...
+10-22 17:51:16.120  8719  8719 D MainActivity: 📬 Loaded 108 MMS messages
+10-22 17:51:16.128  8719  8719 I flutter : 📬 Loaded 46 SMS + 30 MMS for +15627162080
+10-22 17:51:16.129  8719  8719 I flutter : ✅ Returning 76 messages (SMS + MMS)
+10-22 17:51:16.129  8719  8719 I flutter : 💬 ChatScreen: Loaded 76 messages for conversation
